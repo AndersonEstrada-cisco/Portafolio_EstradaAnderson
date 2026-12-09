@@ -1,0 +1,7 @@
+.contacto {
+    background-color: blueviolet;
+}
+
+.contacto div {
+    justify-content: space-between;
+}
